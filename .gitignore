@@ -1,0 +1,27 @@
+# Dependencies
+**/node_modules/
+**/dist/
+**/tmp/
+**/.angular/
+
+# Node.js
+User_management_Backend/node_modules/
+User_management_Backend/.env
+
+# Angular
+User_management_Frontend/node_modules/
+User_management_Frontend/dist/
+User_management_Frontend/.angular/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
